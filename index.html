@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FIRE GIRLS — Metalcore Band</title>
+  <meta name="description" content="Premium cinematic landing page for Fire Girls metalcore band.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <div class="grain"></div>
+  <div class="loader" id="loader"><div class="loader__title">FIRE GIRLS</div><div class="loader__line"></div></div>
+
+  <header class="site-header">
+    <a href="#top" class="brand">FG</a>
+    <nav>
+      <a href="#members">Band</a>
+      <a href="#events">Events</a>
+      <a href="#video">Video</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero section-dark">
+      <div class="hero__image" data-parallax=".18"><img src="assets/img/hero-band.jpg" alt="Fire Girls band"></div>
+      <div class="hero__shade"></div>
+      <div class="hero__content">
+        <p class="eyebrow">Luxury Metalcore Band</p>
+        <h1 class="mega-title">FIRE GIRLS</h1>
+        <div class="hero__bottom">
+          <p class="hero__statement">We are Fire Girls — четыре женских характера, один индустриальный звук, сцена как удар молнии.</p>
+          <a class="cta" href="#members">Open the lineup</a>
+        </div>
+      </div>
+      <div class="scroll-mark">Scroll</div>
+    </section>
+
+    <section class="manifesto section-dark">
+      <div class="manifesto__poster reveal"><img src="assets/img/poster-band.jpg" alt="Fire Girls poster"></div>
+      <div class="manifesto__copy reveal">
+        <p class="eyebrow">We Are Fire Girls</p>
+        <h2>Industrial glamour. Heavy pulse. Four voices of stage fire.</h2>
+        <p>Fire Girls — вымышленный женский metalcore-проект для премиального музыкального промо. Визуальный код: жёлтый кирпич, чёрная кожа, золото сцены, плотный звук и кинематографическая подача.</p>
+      </div>
+    </section>
+
+    <section class="members section-dark" id="members">
+      <div class="section-head reveal">
+        <p class="eyebrow">The Lineup</p>
+        <h2>Four portraits. One pressure wave.</h2>
+      </div>
+      <div class="member-grid">
+        <button class="member-card reveal" data-member="vocal"><img src="assets/img/vocal.jpg" alt="Maria Ogneva"><span>Мария Огнева</span><em>Vocal</em></button>
+        <button class="member-card reveal" data-member="guitar"><img src="assets/img/guitar.jpg" alt="Alina Storm"><span>Алина Шторм</span><em>Guitar</em></button>
+        <button class="member-card reveal" data-member="bass"><img src="assets/img/bass.jpg" alt="Alison Black"><span>Элисон Блэк</span><em>Bass</em></button>
+        <button class="member-card reveal" data-member="drums"><img src="assets/img/drums.jpg" alt="Nika Blaze"><span>Ника Блейз</span><em>Drums</em></button>
+      </div>
+    </section>
+
+    <section class="events section-dark" id="events">
+      <div class="events__sticky">
+        <p class="eyebrow">Soon</p>
+        <h2>Events</h2>
+      </div>
+      <div class="events-track" id="eventsTrack">
+        <article class="event-panel"><span>01</span><h3>New Single Release</h3><p>«We Are Fire Girls» — первый удар, первый клип, первый официальный live-session teaser.</p></article>
+        <article class="event-panel"><span>02</span><h3>Siberian Tour</h3><p>Ночная трасса, клубные сцены, жёлтые прожекторы и плотный индустриальный сет.</p></article>
+        <article class="event-panel"><span>03</span><h3>Behind The Scenes</h3><p>Съёмки в ангаре, кастомные инструменты, студийная хроника и backstage-фото.</p></article>
+        <article class="event-panel"><span>04</span><h3>Studio Sessions</h3><p>Барабаны, бас, риффы, вокальные дубли и премьера концертного промо.</p></article>
+      </div>
+    </section>
+
+    <section class="video section-dark" id="video">
+      <div class="video__bg"><img src="assets/img/hero-band.jpg" alt="Fire Girls video teaser"></div>
+      <div class="video__overlay"></div>
+      <div class="video__content reveal">
+        <p class="eyebrow">Promo Video</p>
+        <h2>WE ARE<br>FIRE GIRLS</h2>
+        <button class="play" type="button">Play teaser</button>
+      </div>
+    </section>
+
+    <footer class="footer section-dark" id="contact">
+      <div class="footer__watermark">FIRE GIRLS</div>
+      <div class="footer__top">
+        <h2>Booking / Press / Collaboration</h2>
+        <p>firegirls.booking@example.com<br>+7 911 000 00 00</p>
+      </div>
+      <div class="footer__links"><a href="#">Instagram</a><a href="#">YouTube</a><a href="#">Spotify</a><a href="#">TikTok</a></div>
+    </footer>
+  </main>
+
+  <div class="profile" id="profile" aria-hidden="true">
+    <button class="profile__close" id="profileClose" type="button">Close</button>
+    <div class="profile__media"><img id="profileImg" src="" alt=""></div>
+    <div class="profile__body">
+      <p class="eyebrow" id="profileRole"></p>
+      <h2 id="profileName"></h2>
+      <p class="profile__lead" id="profileLead"></p>
+      <div class="profile__cols">
+        <div><h3>Stage Persona</h3><p id="profilePersona"></p></div>
+        <div><h3>Equipment</h3><p id="profileGear"></p></div>
+      </div>
+      <h3>Biography</h3>
+      <p id="profileBio"></p>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="https://unpkg.com/lenis@1.1.20/dist/lenis.min.js"></script>
+  <script src="assets/js/script.js"></script>
+</body>
+</html>
